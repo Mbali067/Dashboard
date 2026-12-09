@@ -1,0 +1,1 @@
+export default function MetricCard({icon:Icon,label,value,detail}){return <article className="metric"><div className="metric-icon"><Icon size={19}/></div><div><span>{label}</span><strong>{value??"—"}</strong><small>{detail}</small></div></article>}
